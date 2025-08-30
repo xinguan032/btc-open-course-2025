@@ -1,0 +1,18 @@
+# Bitcoin Runes 系统配置
+
+# 网络配置 (testnet 或 mainnet)
+NETWORK=testnet
+
+# 私钥配置 (支持WIF格式或十六进制格式)
+# WIF格式示例: cVwfreZB3i8iv9JpdSStd9PWhZZGGJCFLS4rEKWfbkahibwhticA
+# 十六进制格式示例: 1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef
+# 警告：在生产环境中请使用安全的密钥管理
+# 当前使用默认测试私钥，仅用于开发测试
+PRIVATE_KEY=
+
+# 数据库配置
+DATABASE_URL=sqlite:///./orders.db
+
+# API配置
+API_HOST=0.0.0.0
+API_PORT=8000 
